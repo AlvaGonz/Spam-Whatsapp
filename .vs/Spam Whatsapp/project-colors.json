@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "fe7ca9b0-814e-41df-866b-e08ff39f9534": {
+      "ProjectGuid": "fe7ca9b0-814e-41df-866b-e08ff39f9534",
+      "DisplayName": "Spam Whatsapp",
+      "ColorIndex": 0
+    }
+  },
+  "NextColorIndex": 1
+}
